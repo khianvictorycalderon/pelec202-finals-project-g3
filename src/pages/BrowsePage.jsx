@@ -80,7 +80,7 @@ function BrowsePage() {
                 Disease · Global Health Data
               </p>
               <h1 className="text-3xl sm:text-4xl font-bold text-white leading-tight">
-                Covide Cases in Countries
+                Covid Cases in Countries
               </h1>
               <p className="text-sky-300/70 text-sm mt-2 max-w-md">
                 Select a country to explore disease statistics, heatmaps, and
