@@ -29,14 +29,14 @@ Our finals project as a collaborative team.
 
 ---
 
-## Initial Setup Instruction for Members Only:
+## Setup:
 1. Download and install [NodeJS](https://nodejs.org/en/download) and [Git](https://git-scm.com/install/) if you don't have it yet.
 2. Clone this repository by opening `git bash` or `cmd` on a folder where you want it to be stored (*`Example: D:\my-projects, Documents, Desktop, etc...`, its up to you*), and run this command `git clone https://github.com/khianvictorycalderon/pelec202-itps205-finals-project-g3.git`
 3. Go to `pelec202-itps205-finals-project-g3` folder and open VS code inside it. After opening, you should see `public` and `src` folders and bunch of other files.
 4. Run `npm install` and wait for it to finish. After installing, you should see a `node_modules` folder. **IGNORE** the **Vulnerabilities** message. Example: `26 vulnerabilities (9 low, 3 moderate, 14 high)`.
 5. Run `npm start` to start development server. You can now edit files inside `src` folder, and do what I assigned to you.
 
-## Push and Pull Instruction for Members Only
+## Git Commit Tutorial:
 1. After the initial setup, always run `git pull origin main` before committing files for latest version of the files.
 2. If you are done with the task assigned to you, commit all the files you've changed by running the following commands:
     ```git
