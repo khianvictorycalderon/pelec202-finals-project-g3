@@ -136,7 +136,7 @@ function BrowsePage() {
               type="text"
               value={filter}
               onChange={(e) => setFilter(e.target.value)}
-              placeholder='Search countries… (press "/" to focus)'
+              placeholder='Search countries…'
               className="w-full pl-9 pr-4 py-2.5 text-sm rounded-xl border border-neutral-200 bg-neutral-50 focus:outline-none focus:ring-2 focus:ring-cyan-400/50 focus:border-cyan-400 transition"
             />
             {filter && (
