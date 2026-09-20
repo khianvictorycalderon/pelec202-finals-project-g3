@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pelec202-itps205-finals-project-g3/static/css/main.2e662a65.css",
+    "main.js": "/pelec202-itps205-finals-project-g3/static/js/main.c97427cf.js",
+    "static/js/0.d8f4fcb5.chunk.js": "/pelec202-itps205-finals-project-g3/static/js/0.d8f4fcb5.chunk.js",
+    "index.html": "/pelec202-itps205-finals-project-g3/index.html",
+    "main.2e662a65.css.map": "/pelec202-itps205-finals-project-g3/static/css/main.2e662a65.css.map",
+    "main.c97427cf.js.map": "/pelec202-itps205-finals-project-g3/static/js/main.c97427cf.js.map",
+    "0.d8f4fcb5.chunk.js.map": "/pelec202-itps205-finals-project-g3/static/js/0.d8f4fcb5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2e662a65.css",
+    "static/js/main.c97427cf.js"
+  ]
+}
